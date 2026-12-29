@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Instrucciones · Publicar Nieve Cantábrica en GitHub Pages</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm 13mm 12mm 13mm;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      color: #0f172a;
+      font-size: 9pt;
+      line-height: 1.38;
+      background: #ffffff;
+    }
+
+    .cover {
+      background: linear-gradient(135deg, #0b192c 0%, #103258 60%, #0369a1 100%);
+      color: #f8fafc;
+      padding: 15px 20px 16px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .cover-badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.22);
+      border: 1px solid rgba(125, 211, 252, 0.5);
+      color: #bae6fd;
+      font-size: 7.8pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .cover h1 {
+      margin: 0 0 6px;
+      font-size: 20pt;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .cover p {
+      margin: 0;
+      font-size: 10pt;
+      color: #dbeafe;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .meta-box {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 8.3pt;
+    }
+
+    .meta-box strong {
+      display: block;
+      color: #7dd3fc;
+      font-size: 7.4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    h2 {
+      font-size: 11.8pt;
+      color: #0c4a6e;
+      border-bottom: 2px solid #0ea5e9;
+      padding-bottom: 2px;
+      margin: 11px 0 6px;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    h3 {
+      font-size: 9.6pt;
+      color: #0f172a;
+      margin: 8px 0 3px;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    p { margin: 3px 0 5px; }
+
+    ul, ol {
+      margin: 3px 0 6px;
+      padding-left: 18px;
+    }
+
+    li { margin-bottom: 3px; }
+
+    code {
+      font-family: Consolas, 'Courier New', monospace;
+      font-size: 8.6pt;
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+
+    pre {
+      font-family: Consolas, 'Courier New', monospace;
+      font-size: 8.1pt;
+      line-height: 1.4;
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 9px 12px;
+      border-radius: 7px;
+      overflow-x: hidden;
+      white-space: pre-wrap;
+      margin: 6px 0 9px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 5px 0 8px;
+      font-size: 8.2pt;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 4.5px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #e0f2fe;
+      color: #0c4a6e;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .callout {
+      border-radius: 8px;
+      padding: 9px 12px;
+      margin: 8px 0 10px;
+      font-size: 9pt;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .callout-info {
+      background: #eff6ff;
+      border-left: 4px solid #0284c7;
+      color: #0c4a6e;
+    }
+
+    .callout-warn {
+      background: #fff7ed;
+      border-left: 4px solid #ea580c;
+      color: #7c2d12;
+    }
+
+    .callout-ok {
+      background: #f0fdf4;
+      border-left: 4px solid #16a34a;
+      color: #14532d;
+    }
+
+    .step-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 8px 12px;
+      margin: 7px 0;
+      background: #ffffff;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: 800;
+      font-size: 9.5pt;
+      flex-shrink: 0;
+    }
+
+    .step-title {
+      font-size: 10.6pt;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    .footer-note {
+      margin-top: 14px;
+      padding-top: 7px;
+      border-top: 1px solid #cbd5e1;
+      font-size: 8pt;
+      color: #475569;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PÁGINA 1 -->
+  <div class="cover">
+    <span class="cover-badge">Manual paso a paso · 100 % gratuito</span>
+    <h1>Publicar “Nieve Cantábrica” en GitHub Pages</h1>
+    <p>Guía completa para subir la web de <strong>Valgrande-Pajares, San Isidro y Fuentes de Invierno</strong> a GitHub, hacerla pública y dejarla actualizándose de forma totalmente autónoma.</p>
+    <div class="meta-grid">
+      <div class="meta-box"><strong>Estaciones incluidas</strong>Pajares · San Isidro · Fuentes</div>
+      <div class="meta-box"><strong>Actualización</strong>Automática cada hora (GitHub Actions)</div>
+      <div class="meta-box"><strong>Coste / Claves API</strong>0 € · Sin API keys obligatorias</div>
+    </div>
+  </div>
+
+  <h2>1. Qué contiene la carpeta <code>C:\Users\Rodrigo\Downloads\web</code></h2>
+  <p>Todo lo necesario para que tu web funcione y se actualice sola ya está listo dentro de la carpeta <code>web</code>. No necesitas instalar Python ni Node.js en tu ordenador: GitHub ejecuta la automatización en sus servidores gratuitos.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 31%;">Archivo / Carpeta</th>
+        <th>Función</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>index.html</code></td>
+        <td>Página principal de la web (comparativa global, partes de nieve, pistas, webcams y meteo a 4 días).</td>
+      </tr>
+      <tr>
+        <td><code>css/styles.css</code></td>
+        <td>Diseño responsive (PC, tablet y móvil) con modo oscuro alpino y modo claro.</td>
+      </tr>
+      <tr>
+        <td><code>js/app.js</code></td>
+        <td>Lógica interactiva: pestañas, histórico/timelapse de webcams, pantalla completa y botón de meteo en directo.</td>
+      </tr>
+      <tr>
+        <td><code>data/ski-data.json</code> y <code>ski-data.js</code></td>
+        <td>Datos actuales de las 3 estaciones. El archivo <code>.js</code> permite abrir <code>index.html</code> directamente en local.</td>
+      </tr>
+      <tr>
+        <td><code>data/webcams/</code></td>
+        <td>Capturas de muestra iniciales y, tras activar Actions, el histórico real comprimido (máx. 24 fotos por cámara).</td>
+      </tr>
+      <tr>
+        <td><code>scripts/update_data.py</code></td>
+        <td>Programa en Python que descarga partes de nieve, webcams y las 3 fuentes del tiempo automáticamente.</td>
+      </tr>
+      <tr>
+        <td><code>scripts/requirements.txt</code></td>
+        <td>Lista de librerías Python que instala GitHub Actions (<code>requests</code>, <code>beautifulsoup4</code>, <code>lxml</code>, <code>Pillow</code>).</td>
+      </tr>
+      <tr>
+        <td><code>.github/workflows/update-data.yml</code></td>
+        <td><strong>Archivo clave (carpeta oculta):</strong> le dice a GitHub cuándo y cómo actualizar tu web solo.</td>
+      </tr>
+      <tr>
+        <td><code>.nojekyll</code></td>
+        <td>Evita que GitHub Pages filtre carpetas o archivos con guion bajo u ocultos.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. Cómo funciona la actualización autónoma</h2>
+  <ol>
+    <li><strong>Meteorología (4 días × 3 webs):</strong> en cada ejecución consulta <strong>Yr.no (MET Norway)</strong>, <strong>Open-Meteo · ECMWF</strong> (modelo europeo usado en Windy) y <strong>NOAA · GFS</strong> (modelo americano usado en Snow-Forecast), comparando temperatura máx/mín, sensación térmica, viento, nieve y lluvia para hoy, mañana, pasado y +3 días.</li>
+    <li><strong>Partes de nieve y pistas:</strong> consulta las webs oficiales de cada estación y usa <em>Infonieve</em> como respaldo. Si una web falla temporalmente, conserva el último parte válido para no poner ceros falsos. Calcula la previsión de kilómetros para mañana (si no figura dato oficial, realiza una estimación basada en la meteo y la etiqueta como <em>estimada</em>).</li>
+    <li><strong>Webcams en directo e histórico:</strong> intenta descargar las imágenes <code>.jpg</code> de las cámaras, elimina duplicados idénticos, las comprime a máx. 960 px y guarda hasta 24 capturas por cámara para poder revisar las anteriores y reproducir el timelapse.</li>
+    <li><strong>Publicación automática:</strong> si hay datos nuevos en <code>data/</code>, GitHub Actions hace un commit automático y GitHub Pages refresca tu web pública al instante.</li>
+  </ol>
+
+  <div class="callout callout-info">
+    <strong>Probar la web antes de subirla:</strong> puedes hacer doble clic en <code>C:\Users\Rodrigo\Downloads\web\index.html</code> para verla ya en tu navegador. Funcionará incluso sin internet gracias al respaldo <code>data/ski-data.js</code>, y con el botón <em>“Cargar meteo real ahora”</em> actualizará los modelos ECMWF y GFS al momento.
+  </div>
+
+  <!-- PÁGINA 2 -->
+  <div class="page-break"></div>
+
+  <h2>3. Guía paso a paso para subirla y hacerla pública</h2>
+
+  <div class="step-card">
+    <div class="step-header">
+      <span class="step-num">1</span>
+      <span class="step-title">Crear una cuenta y un repositorio público en GitHub</span>
+    </div>
+    <ol>
+      <li>Entra en <strong>https://github.com</strong> y crea una cuenta gratuita (o inicia sesión).</li>
+      <li>Pulsa el botón verde <strong>New</strong> (arriba a la izquierda) para crear un repositorio nuevo.</li>
+      <li>En <strong>Repository name</strong> escribe un nombre corto, por ejemplo: <code>nieve-cantabrica</code>.</li>
+      <li>Marca la opción <strong>Public</strong> (<em>obligatorio</em> para GitHub Pages y Actions gratuitos).</li>
+      <li>Deja desmarcadas las casillas de README / .gitignore / License (ya van creados en tu carpeta) y pulsa <strong>Create repository</strong>.</li>
+    </ol>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <span class="step-num">2</span>
+      <span class="step-title">Subir todos los archivos de la carpeta <code>C:\Users\Rodrigo\Downloads\web</code></span>
+    </div>
+    <div class="callout callout-warn" style="margin: 5px 0 8px;">
+      <strong>¡MUY IMPORTANTE sobre la carpeta oculta <code>.github</code>!</strong><br>
+      En Windows, las carpetas que empiezan por punto (<code>.github</code>) y el archivo <code>.nojekyll</code> suelen ignorarse si arrastras archivos directamente al navegador. Usa la <strong>Opción A (GitHub Desktop)</strong> o sigue la nota de la Opción B para no perder la automatización.
+    </div>
+
+    <h3>Opción A (Recomendada — Sin escribir comandos): GitHub Desktop</h3>
+    <ol>
+      <li>Descarga e instala <strong>GitHub Desktop</strong> desde <strong>https://desktop.github.com</strong> e inicia sesión con tu cuenta.</li>
+      <li>Ve a <strong>File → Add local repository…</strong> y selecciona la carpeta <code>C:\Users\Rodrigo\Downloads\web</code>. Si indica que aún no es un repositorio Git, pulsa <em>create a repository</em> (o clona primero el repositorio vacío que creaste y copia dentro todo el contenido de <code>C:\Users\Rodrigo\Downloads\web</code>, <strong>incluidas</strong> las carpetas ocultas).</li>
+      <li>Comprueba que en la lista de cambios aparece <code>.github/workflows/update-data.yml</code> y <code>.nojekyll</code>.</li>
+      <li>Escribe un título en <strong>Summary</strong> (ej. <code>Primera subida web nieve</code>), pulsa <strong>Commit to main</strong> y después <strong>Publish repository</strong> / <strong>Push origin</strong>.</li>
+    </ol>
+
+    <h3>Opción B (Sin instalar programas): Subir desde el navegador web</h3>
+    <ol>
+      <li>En tu repositorio vacío de GitHub, pulsa <strong>uploading an existing file</strong>.</li>
+      <li>Arrastra todo el contenido de <code>C:\Users\Rodrigo\Downloads\web</code> (<code>index.html</code>, <code>css</code>, <code>js</code>, <code>data</code>, <code>scripts</code>, <code>README.md</code>, <code>INSTRUCCIONES_GITHUB_PAGES.pdf</code>) y pulsa <strong>Commit changes</strong>.</li>
+      <li>Después, añade el archivo oculto de automatización manualmente: pulsa <strong>Add file → Create new file</strong>, escribe exactamente en el campo de nombre:<br>
+        <code>.github/workflows/update-data.yml</code>
+      </li>
+      <li>Abre tu archivo local <code>C:\Users\Rodrigo\Downloads\web\.github\workflows\update-data.yml</code> con el Bloc de notas, copia todo el texto, pégalo en GitHub y pulsa <strong>Commit changes</strong>.</li>
+      <li>Repite lo mismo para crear un archivo vacío llamado <code>.nojekyll</code> y pulsa <strong>Commit changes</strong>.</li>
+    </ol>
+
+    <h3>Opción C (Si tienes Git instalado en consola)</h3>
+    <pre>cd C:\Users\Rodrigo\Downloads\web
+git init -b main
+git add .
+git commit -m "Primera subida de Nieve Cantábrica"
+git remote add origin https://github.com/TU_USUARIO/nieve-cantabrica.git
+git push -u origin main</pre>
+  </div>
+
+  <!-- PÁGINA 3 -->
+  <div class="page-break"></div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <span class="step-num">3</span>
+      <span class="step-title">Dar permiso de escritura a GitHub Actions (Imprescindible)</span>
+    </div>
+    <p>Sin este paso, el robot podrá descargar los datos pero <strong>no tendrá permiso para guardarlos</strong> en tu repositorio.</p>
+    <ol>
+      <li>Dentro de tu repositorio en GitHub, ve a la pestaña <strong>Settings</strong> (Configuración).</li>
+      <li>En el menú lateral izquierdo, despliega <strong>Actions</strong> y pulsa en <strong>General</strong>.</li>
+      <li>Baja hasta el apartado <strong>Workflow permissions</strong>.</li>
+      <li>Selecciona la casilla <strong>Read and write permissions</strong>.</li>
+      <li>Pulsa el botón <strong>Save</strong> para guardar el cambio.</li>
+    </ol>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <span class="step-num">4</span>
+      <span class="step-title">Activar GitHub Pages para hacer pública tu web</span>
+    </div>
+    <ol>
+      <li>En el mismo menú de <strong>Settings</strong>, pulsa en <strong>Pages</strong> (columna izquierda).</li>
+      <li>En <strong>Build and deployment → Source</strong>, deja seleccionado <strong>Deploy from a branch</strong>.</li>
+      <li>En <strong>Branch</strong>, elige <code>main</code> y en la carpeta deja <code>/ (root)</code>.</li>
+      <li>Pulsa <strong>Save</strong>.</li>
+      <li>Espera entre 1 y 2 minutos y recarga esa misma página. Arriba aparecerá un aviso con tu dirección pública, similar a:<br>
+        <code>https://TU_USUARIO.github.io/nieve-cantabrica/</code>
+      </li>
+    </ol>
+    <div class="callout callout-ok" style="margin: 6px 0 0;">
+      ¡Ya puedes compartir ese enlace desde cualquier móvil u ordenador! La web se adapta automáticamente a pantallas pequeñas y no requiere contraseña.
+    </div>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <span class="step-num">5</span>
+      <span class="step-title">Lanzar la primera actualización automática ahora mismo</span>
+    </div>
+    <ol>
+      <li>Ve a la pestaña <strong>Actions</strong> (arriba en tu repositorio).</li>
+      <li>Si es la primera vez, pulsa <em>I understand my workflows, go ahead and enable them</em> si aparece ese aviso.</li>
+      <li>En la izquierda, haz clic en <strong>Actualizar partes, webcams y meteo</strong>.</li>
+      <li>Pulsa el botón desplegable <strong>Run workflow → Run workflow</strong> (verde).</li>
+      <li>Espera unos 30–60 segundos hasta que aparezca un <strong>círculo verde (✓)</strong>.</li>
+      <li>Espera 1 minuto más a que GitHub Pages republique y abre tu web con <code>Ctrl + F5</code>: el aviso de <em>“Modo referencia inicial”</em> desaparecerá y verás los datos reales de Yr.no, ECMWF, GFS, partes y capturas disponibles.</li>
+    </ol>
+  </div>
+
+  <h2>4. Personalización y solución de problemas frecuentes</h2>
+
+  <h3>Cambiar la frecuencia de actualización (cron)</h3>
+  <p>Edita el archivo <code>.github/workflows/update-data.yml</code> desde GitHub (icono del lápiz). Las horas están en <strong>UTC</strong> (en invierno España es UTC+1):</p>
+  <pre>schedule:
+  - cron: '0 6-20 * * *'   # Cada hora de 07:00 a 21:00 (hora España invierno)
+  - cron: '0 0,4,22 * * *' # Además a la 01:00, 05:00 y 23:00</pre>
+  <p>Si quieres actualizar aún más a menudo durante el día, cambia <code>0 6-20 * * *</code> por <code>*/30 6-20 * * *</code> (cada 30 minutos).</p>
+
+  <h3>Añadir o fijar una URL directa de webcam nueva</h3>
+  <p>Si localizas una URL directa <code>.jpg</code> de una cámara oficial, abre <code>scripts/update_data.py</code> y agrégala en <code>STATION_SCRAPE_CONFIG → "direct_cams"</code>. En la siguiente ejecución automática empezará a archivar su histórico.</p>
+
+  <!-- PÁGINA 4 -->
+  <div class="page-break"></div>
+
+  <h3>Tabla rápida de solución de problemas</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 31%;">Síntoma</th>
+        <th style="width: 30%;">Causa habitual</th>
+        <th>Solución</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>La pestaña <strong>Actions</strong> está vacía.</td>
+        <td>No se subió la carpeta oculta <code>.github/workflows/update-data.yml</code>.</td>
+        <td>Créala manualmente en GitHub con <em>Add file → Create new file</em> (Opción B del Paso 2).</td>
+      </tr>
+      <tr>
+        <td>Error <code>403 Permission denied</code> al hacer <code>git push</code> en Actions.</td>
+        <td>Falta permiso de escritura para el bot de GitHub Actions.</td>
+        <td>Ve a <code>Settings → Actions → General → Workflow permissions</code>, marca <strong>Read and write permissions</strong> y pulsa <strong>Save</strong>.</td>
+      </tr>
+      <tr>
+        <td>La web pública sigue mostrando datos antiguos.</td>
+        <td>Caché del navegador o GitHub Pages aún publicando.</td>
+        <td>Espera 1–2 minutos tras el ✓ verde de Actions y recarga con <code>Ctrl + Shift + R</code> (o <code>Ctrl + F5</code>).</td>
+      </tr>
+      <tr>
+        <td>Una webcam no carga en directo.</td>
+        <td>La estación bloquea el enlace externo (<em>hotlink</em>) o cambió la ruta.</td>
+        <td>La propia web cambia automáticamente a la última captura guardada y ofrece el botón <em>“Abrir webcam en web oficial”</em>.</td>
+      </tr>
+      <tr>
+        <td>El parte de nieve muestra <em>“Cerrada”</em> o un dato anterior.</td>
+        <td>Fuera de temporada, día cerrado o cambio temporal en el HTML oficial.</td>
+        <td>Por seguridad el script conserva el último parte válido y usa <em>Infonieve</em> como respaldo. Puedes comprobar el detalle en <code>data/ski-data.json → meta.scraper_log</code>.</td>
+      </tr>
+      <tr>
+        <td>La web en GitHub Pages da error <code>404</code>.</td>
+        <td><code>index.html</code> quedó dentro de una subcarpeta (ej. <code>/web/index.html</code>).</td>
+        <td>El archivo <code>index.html</code> debe estar en la <strong>raíz</strong> del repositorio (directamente en <code>main</code>), no dentro de otra carpeta <code>web/</code>.</td>
+      </tr>
+      <tr>
+        <td>¿Puede crecer demasiado el repositorio por las fotos?</td>
+        <td>Acumulación infinita de imágenes.</td>
+        <td>Ya está controlado: cada imagen se comprime a JPEG (máx. 960 px) y el script <strong>borra automáticamente</strong> las más antiguas al pasar de 24 capturas por cámara.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>5. Resumen de comprobación final (Checklist)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 8%;">OK</th>
+        <th>Comprobación</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="text-align:center;">☐</td><td>Repositorio creado como <strong>Public</strong> en GitHub.</td></tr>
+      <tr><td style="text-align:center;">☐</td><td><code>index.html</code> está en la raíz del repositorio (no dentro de una subcarpeta <code>web/</code>).</td></tr>
+      <tr><td style="text-align:center;">☐</td><td>Existe el archivo <code>.github/workflows/update-data.yml</code> y el archivo vacío <code>.nojekyll</code>.</td></tr>
+      <tr><td style="text-align:center;">☐</td><td>Permiso <strong>Read and write permissions</strong> activado en <code>Settings → Actions → General</code>.</td></tr>
+      <tr><td style="text-align:center;">☐</td><td>GitHub Pages activado en <code>Settings → Pages</code> apuntando a rama <code>main</code> y carpeta <code>/ (root)</code>.</td></tr>
+      <tr><td style="text-align:center;">☐</td><td>Primera ejecución manual lanzada desde <strong>Actions → Run workflow</strong> con resultado verde (✓).</td></tr>
+      <tr><td style="text-align:center;">☐</td><td>Web abierta desde la URL pública <code>https://TU_USUARIO.github.io/TU_REPO/</code> comprobando partes, webcams y meteo a 4 días.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>6. Fuentes de datos y enlaces oficiales incluidos</h2>
+  <ul>
+    <li><strong>Valgrande-Pajares:</strong> <code>valgrande-pajares.com</code> · Infonieve · Yr.no · Windy · Snow-Forecast · AEMET Lena</li>
+    <li><strong>San Isidro (NieveLeón):</strong> <code>nieveleonsanisidro.com</code> · Tel. parte 987 731 115 · Infonieve · Yr.no · Windy · Snow-Forecast · AEMET Puebla de Lillo</li>
+    <li><strong>Fuentes de Invierno:</strong> <code>fuentesdeinvierno.com</code> · Infonieve · Yr.no · Windy · Snow-Forecast · AEMET Aller</li>
+    <li><strong>APIs meteorológicas gratuitas sin clave:</strong> MET Norway Locationforecast 2.0 (<code>api.met.no</code>) y Open-Meteo (<code>api.open-meteo.com</code>, modelos <code>ecmwf_ifs</code> y <code>gfs_seamless</code>).</li>
+  </ul>
+
+  <div class="callout callout-info">
+    <strong>Nota sobre límites gratuitos de GitHub:</strong> En repositorios <strong>públicos</strong>, tanto GitHub Pages como GitHub Actions tienen uso gratuito ilimitado para proyectos estándar. Este proyecto tarda menos de 1 minuto por ejecución y se mantiene muy por debajo de cualquier límite de tamaño o tráfico.
+  </div>
+
+  <div class="footer-note">
+    Nieve Cantábrica · Manual generado automáticamente junto con el proyecto web en <code>C:\Users\Rodrigo\Downloads\web</code>
+  </div>
+
+</body>
+</html>

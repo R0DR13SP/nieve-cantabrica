@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#19233d"/>
+      <stop offset="55%" stop-color="#4b5a84"/>
+      <stop offset="100%" stop-color="#f09c6e"/>
+    </linearGradient>
+    <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecd8e4"/>
+      <stop offset="100%" stop-color="#7c8fa7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="195" cy="195" r="40" fill="#ffd2a6" opacity="0.82"/>
+  <path d="M0 300 L160 190 L310 265 L480 150 L645 250 L800 175 L960 245 L960 540 L0 540 Z" fill="url(#mtn)"/>
+  <path d="M0 375 L220 285 L440 355 L680 265 L960 335 L960 540 L0 540 Z" fill="#d6dce6"/>
+  <path d="M0 440 Q320 390 640 435 T960 405 L960 540 L0 540 Z" fill="#b4c3d6"/>
+  <line x1="120" y1="540" x2="480" y2="180" stroke="#1e293b" stroke-width="2.5" opacity="0.6"/>
+  <polygon points="730,420 795,385 860,420" fill="#334155"/>
+  <rect x="742" y="420" width="106" height="44" fill="#94a3b8"/>
+  <rect x="760" y="432" width="22" height="16" fill="#fef08a"/>
+  <rect x="798" y="432" width="22" height="16" fill="#fef08a"/>
+  <rect x="0" y="0" width="960" height="44" fill="#0b1524" opacity="0.78"/>
+  <circle cx="26" cy="22" r="6" fill="#f59e0b"/>
+  <text x="42" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">SAN ISIDRO · VISTA DE MUESTRA</text>
+  <text x="936" y="27" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#fde68a">15:00 CET · LUZ DORADA · -2°C</text>
+  <rect x="0" y="498" width="960" height="42" fill="#0b1524" opacity="0.72"/>
+  <text x="24" y="524" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1">Imagen de referencia inicial — Al activar GitHub Actions se sustituirá por capturas reales (.jpg) de la estación</text>
+</svg>

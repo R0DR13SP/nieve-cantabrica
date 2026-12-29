@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2646"/>
+      <stop offset="50%" stop-color="#4e5d88"/>
+      <stop offset="100%" stop-color="#f2a679"/>
+    </linearGradient>
+    <linearGradient id="snow1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3d5e8"/>
+      <stop offset="100%" stop-color="#7d8fa8"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="240" cy="210" r="42" fill="#ffd1a1" opacity="0.8"/>
+  <path d="M0 325 L125 225 L265 295 L410 185 L560 275 L725 190 L860 265 L960 220 L960 540 L0 540 Z" fill="url(#snow1)"/>
+  <path d="M0 385 L180 300 L365 360 L545 270 L740 340 L960 280 L960 540 L0 540 Z" fill="#d9dfe8"/>
+  <path d="M120 540 Q320 400 540 430 Q740 455 960 390 L960 540 Z" fill="#b7c6d8"/>
+  <line x1="250" y1="540" x2="545" y2="270" stroke="#243041" stroke-width="3" opacity="0.6"/>
+  <line x1="395" y1="355" x2="395" y2="415" stroke="#1e293b" stroke-width="5"/>
+  <line x1="378" y1="355" x2="412" y2="355" stroke="#1e293b" stroke-width="4"/>
+  <rect x="0" y="0" width="960" height="44" fill="#0b1524" opacity="0.78"/>
+  <circle cx="26" cy="22" r="6" fill="#f59e0b"/>
+  <text x="42" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">VALGRANDE-PAJARES · VISTA DE MUESTRA</text>
+  <text x="936" y="27" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#fde68a">15:00 CET · TARDE · VISIBILIDAD ALTA · -2°C</text>
+  <rect x="0" y="498" width="960" height="42" fill="#0b1524" opacity="0.72"/>
+  <text x="24" y="524" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1">Imagen de referencia inicial — Al activar GitHub Actions se sustituirá por capturas reales (.jpg) de la estación</text>
+</svg>
