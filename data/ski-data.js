@@ -1,7 +1,7 @@
 window.SKI_DATA = {
   "meta": {
     "title": "Parte de Nieve · Cordillera Cantábrica",
-    "generated_at": "2026-12-31T14:42:44+01:00",
+    "generated_at": "2026-12-31T21:45:44+01:00",
     "timezone": "Europe/Madrid",
     "is_initial_sample": false,
     "notice": "",
@@ -32,7 +32,7 @@ window.SKI_DATA = {
       }
     ],
     "scraper_log": {
-      "last_run": "2026-12-31T14:42:44+01:00",
+      "last_run": "2026-12-31T21:45:44+01:00",
       "stations": {
         "pajares": {
           "weather": {
@@ -47,10 +47,10 @@ window.SKI_DATA = {
           "weather": {
             "yr": "ok:4d",
             "ecmwf": "ok:4d",
-            "gfs": "fallback_prev"
+            "gfs": "ok:4d"
           },
           "report": "ok:4_fields(Web oficial)",
-          "webcams": "saved:0"
+          "webcams": "saved:5"
         },
         "fuentes_de_invierno": {
           "weather": {
@@ -58,7 +58,7 @@ window.SKI_DATA = {
             "ecmwf": "ok:4d",
             "gfs": "ok:4d"
           },
-          "report": "ok:6_fields(Web oficial)",
+          "report": "ok:8_fields(Web oficial + Infonieve)",
           "webcams": "saved:2"
         }
       },
@@ -94,7 +94,7 @@ window.SKI_DATA = {
       "report": {
         "status": "Cerrada",
         "status_key": "closed",
-        "updated_at": "2026-12-31T14:42:47+01:00",
+        "updated_at": "2026-12-31T21:45:47+01:00",
         "km_open": 0.0,
         "km_total": 38.0,
         "forecast_tomorrow_km": 0.0,
@@ -183,20 +183,20 @@ window.SKI_DATA = {
         }
       ],
       "weather": {
-        "updated_at": "2026-12-31T14:42:44+01:00",
+        "updated_at": "2026-12-31T21:45:44+01:00",
         "sources": {
           "yr": [
             {
               "date": "2026-12-31",
               "label": "Hoy",
-              "icon": "partly_cloudy",
-              "condition": "Intervalos nubosos",
-              "temp_max": -0.6,
-              "temp_min": -3.9,
-              "feels_max": -6.1,
-              "feels_min": -7.8,
-              "wind_max": 22.0,
-              "gust_max": 32.0,
+              "icon": "cloudy",
+              "condition": "Nuboso",
+              "temp_max": -3.5,
+              "temp_min": -4.2,
+              "feels_max": -7.6,
+              "feels_min": -8.5,
+              "wind_max": 10.0,
+              "gust_max": 15.0,
               "snow_cm": 0.0,
               "rain_mm": 0.0,
               "precip_prob": null
@@ -206,14 +206,14 @@ window.SKI_DATA = {
               "label": "Mañana",
               "icon": "cloudy",
               "condition": "Nuboso",
-              "temp_max": 2.2,
-              "temp_min": -3.0,
-              "feels_max": -1.8,
-              "feels_min": -7.2,
-              "wind_max": 17.0,
-              "gust_max": 26.0,
-              "snow_cm": 0.9,
-              "rain_mm": 1.1,
+              "temp_max": 2.6,
+              "temp_min": -2.9,
+              "feels_max": -1.4,
+              "feels_min": -6.8,
+              "wind_max": 19.0,
+              "gust_max": 29.0,
+              "snow_cm": 1.4,
+              "rain_mm": 1.6,
               "precip_prob": null
             },
             {
@@ -221,14 +221,14 @@ window.SKI_DATA = {
               "label": "Pasado",
               "icon": "sleet",
               "condition": "Aguanieve",
-              "temp_max": 1.9,
-              "temp_min": -2.7,
-              "feels_max": -2.2,
-              "feels_min": -8.9,
-              "wind_max": 23.0,
-              "gust_max": 35.0,
-              "snow_cm": 29.4,
-              "rain_mm": 9.2,
+              "temp_max": 2.0,
+              "temp_min": -2.2,
+              "feels_max": -1.2,
+              "feels_min": -7.5,
+              "wind_max": 19.0,
+              "gust_max": 28.0,
+              "snow_cm": 23.8,
+              "rain_mm": 22.1,
               "precip_prob": null
             },
             {
@@ -237,12 +237,12 @@ window.SKI_DATA = {
               "icon": "fog",
               "condition": "Niebla",
               "temp_max": -0.9,
-              "temp_min": -3.1,
-              "feels_max": -2.6,
-              "feels_min": -8.6,
-              "wind_max": 19.0,
-              "gust_max": 28.0,
-              "snow_cm": 1.3,
+              "temp_min": -2.9,
+              "feels_max": -4.5,
+              "feels_min": -7.9,
+              "wind_max": 17.0,
+              "gust_max": 25.0,
+              "snow_cm": 1.6,
               "rain_mm": 0.0,
               "precip_prob": null
             }
@@ -253,44 +253,44 @@ window.SKI_DATA = {
               "label": "Hoy",
               "icon": "snow",
               "condition": "Chubascos de nieve",
-              "temp_max": -0.7,
-              "temp_min": -4.3,
+              "temp_max": -0.6,
+              "temp_min": -4.9,
               "feels_max": -4.5,
-              "feels_min": -7.7,
-              "wind_max": 19.0,
-              "gust_max": 54.0,
+              "feels_min": -8.1,
+              "wind_max": 18.0,
+              "gust_max": 53.0,
               "snow_cm": 0.9,
               "rain_mm": 0.0,
-              "precip_prob": 67
+              "precip_prob": 78
             },
             {
               "date": "2027-01-01",
               "label": "Mañana",
               "icon": "rain_light",
               "condition": "Llovizna",
-              "temp_max": 2.1,
-              "temp_min": -3.4,
-              "feels_max": -1.4,
-              "feels_min": -6.8,
+              "temp_max": 2.4,
+              "temp_min": -3.5,
+              "feels_max": -1.9,
+              "feels_min": -6.7,
               "wind_max": 15.0,
-              "gust_max": 51.0,
+              "gust_max": 54.0,
               "snow_cm": 0.0,
-              "rain_mm": 1.9,
-              "precip_prob": 68
+              "rain_mm": 2.4,
+              "precip_prob": 92
             },
             {
               "date": "2027-01-02",
               "label": "Pasado",
-              "icon": "storm",
-              "condition": "Tormenta",
-              "temp_max": 1.8,
-              "temp_min": -3.0,
-              "feels_max": -1.7,
-              "feels_min": -8.1,
-              "wind_max": 18.0,
-              "gust_max": 68.0,
+              "icon": "rain",
+              "condition": "Chubascos moderados",
+              "temp_max": 2.0,
+              "temp_min": -2.6,
+              "feels_max": -0.9,
+              "feels_min": -7.0,
+              "wind_max": 16.0,
+              "gust_max": 62.0,
               "snow_cm": 1.5,
-              "rain_mm": 24.8,
+              "rain_mm": 36.0,
               "precip_prob": 100
             },
             {
@@ -298,15 +298,15 @@ window.SKI_DATA = {
               "label": "+3 días",
               "icon": "snow",
               "condition": "Chubascos de nieve",
-              "temp_max": -1.0,
-              "temp_min": -3.3,
-              "feels_max": -4.8,
-              "feels_min": -7.9,
-              "wind_max": 16.0,
-              "gust_max": 51.0,
-              "snow_cm": 7.8,
-              "rain_mm": 6.9,
-              "precip_prob": 95
+              "temp_max": -1.1,
+              "temp_min": -3.1,
+              "feels_max": -4.4,
+              "feels_min": -7.5,
+              "wind_max": 15.0,
+              "gust_max": 44.0,
+              "snow_cm": 6.0,
+              "rain_mm": 2.2,
+              "precip_prob": 97
             }
           ],
           "gfs": [
@@ -315,14 +315,14 @@ window.SKI_DATA = {
               "label": "Hoy",
               "icon": "snow",
               "condition": "Chubascos de nieve",
-              "temp_max": -0.6,
-              "temp_min": -5.5,
+              "temp_max": -0.5,
+              "temp_min": -5.2,
               "feels_max": -4.1,
-              "feels_min": -8.4,
-              "wind_max": 15.0,
+              "feels_min": -7.9,
+              "wind_max": 14.0,
               "gust_max": 45.0,
               "snow_cm": 1.6,
-              "rain_mm": 0.1,
+              "rain_mm": 0.0,
               "precip_prob": 100
             },
             {
@@ -330,29 +330,29 @@ window.SKI_DATA = {
               "label": "Mañana",
               "icon": "rain_light",
               "condition": "Llovizna débil",
-              "temp_max": 0.4,
-              "temp_min": -5.5,
-              "feels_max": -3.0,
-              "feels_min": -8.9,
-              "wind_max": 11.0,
-              "gust_max": 20.0,
+              "temp_max": 2.0,
+              "temp_min": -5.3,
+              "feels_max": -1.4,
+              "feels_min": -8.7,
+              "wind_max": 10.0,
+              "gust_max": 30.0,
               "snow_cm": 0.0,
-              "rain_mm": 0.3,
-              "precip_prob": 70
+              "rain_mm": 0.7,
+              "precip_prob": 97
             },
             {
               "date": "2027-01-02",
               "label": "Pasado",
               "icon": "snow",
               "condition": "Chubascos de nieve",
-              "temp_max": 2.3,
-              "temp_min": -3.7,
-              "feels_max": -0.9,
-              "feels_min": -7.9,
-              "wind_max": 17.0,
-              "gust_max": 53.0,
-              "snow_cm": 0.4,
-              "rain_mm": 33.1,
+              "temp_max": 3.4,
+              "temp_min": -3.0,
+              "feels_max": -0.8,
+              "feels_min": -7.2,
+              "wind_max": 20.0,
+              "gust_max": 71.0,
+              "snow_cm": 1.3,
+              "rain_mm": 34.6,
               "precip_prob": 100
             },
             {
@@ -360,15 +360,15 @@ window.SKI_DATA = {
               "label": "+3 días",
               "icon": "snow",
               "condition": "Chubascos de nieve",
-              "temp_max": -1.4,
-              "temp_min": -4.4,
-              "feels_max": -5.5,
-              "feels_min": -9.2,
-              "wind_max": 17.0,
+              "temp_max": -0.4,
+              "temp_min": -4.3,
+              "feels_max": -4.8,
+              "feels_min": -9.0,
+              "wind_max": 16.0,
               "gust_max": 27.0,
-              "snow_cm": 9.8,
-              "rain_mm": 1.4,
-              "precip_prob": 77
+              "snow_cm": 16.0,
+              "rain_mm": 7.1,
+              "precip_prob": 97
             }
           ]
         }
@@ -402,9 +402,9 @@ window.SKI_DATA = {
       "report": {
         "status": "Abierta",
         "status_key": "open",
-        "updated_at": "2026-12-31T14:43:59+01:00",
+        "updated_at": "2026-12-31T21:46:38+01:00",
         "km_open": 0.0,
-        "km_total": 34.0,
+        "km_total": 34.001,
         "forecast_tomorrow_km": 0.0,
         "forecast_tomorrow_type": "estimada",
         "forecast_tomorrow_note": "Condiciones estables respecto a hoy (estimación automática; consultar parte matinal oficial).",
@@ -441,7 +441,7 @@ window.SKI_DATA = {
           "elevation": "1.700 m",
           "live_url": "http://www.nieveleonsanisidro.com/img/sanisidro/webcam/CebolledoI.jpg",
           "external_page": "https://www.nieveleonsanisidro.com/",
-          "latest_image": "data/webcams/san_isidro/cebolledo_1700/20261230_2131.jpg",
+          "latest_image": "data/webcams/san_isidro/cebolledo_1700/20261231_2146.jpg",
           "is_sample": false,
           "history": [
             {
@@ -464,6 +464,13 @@ window.SKI_DATA = {
               "url": "data/webcams/san_isidro/cebolledo_1700/20261230_2131.jpg",
               "sha256": "b58de7565a524db5eb686f0a71a97ebdfdf61e763d1a64b691a3312253126c79",
               "is_sample": false
+            },
+            {
+              "timestamp": "2026-12-31T21:46:39+01:00",
+              "label": "31 dic · 21:46",
+              "url": "data/webcams/san_isidro/cebolledo_1700/20261231_2146.jpg",
+              "sha256": "b320097364fbac876b64fa0fa04a2963ba2ba1c2f6232677f3fd5aff09dfaac8",
+              "is_sample": false
             }
           ]
         },
@@ -473,7 +480,7 @@ window.SKI_DATA = {
           "elevation": "2.000 m",
           "live_url": "http://www.nieveleonsanisidro.com/img/sanisidro/webcam/CebolledoI.jpg",
           "external_page": "https://www.nieveleonsanisidro.com/",
-          "latest_image": "data/webcams/san_isidro/cebolledo_2000/20261230_2131.jpg",
+          "latest_image": "data/webcams/san_isidro/cebolledo_2000/20261231_2146.jpg",
           "is_sample": false,
           "history": [
             {
@@ -496,6 +503,13 @@ window.SKI_DATA = {
               "url": "data/webcams/san_isidro/cebolledo_2000/20261230_2131.jpg",
               "sha256": "b58de7565a524db5eb686f0a71a97ebdfdf61e763d1a64b691a3312253126c79",
               "is_sample": false
+            },
+            {
+              "timestamp": "2026-12-31T21:46:39+01:00",
+              "label": "31 dic · 21:46",
+              "url": "data/webcams/san_isidro/cebolledo_2000/20261231_2146.jpg",
+              "sha256": "b320097364fbac876b64fa0fa04a2963ba2ba1c2f6232677f3fd5aff09dfaac8",
+              "is_sample": false
             }
           ]
         },
@@ -505,7 +519,7 @@ window.SKI_DATA = {
           "elevation": "2.020 m",
           "live_url": "https://www.nieveleonsanisidro.com/img/sanisidro/webcam/Requejines.jpg?intmp=1798630245",
           "external_page": "https://www.nieveleonsanisidro.com/",
-          "latest_image": "data/webcams/san_isidro/requejines/20261230_2131.jpg",
+          "latest_image": "data/webcams/san_isidro/requejines/20261231_2146.jpg",
           "is_sample": false,
           "history": [
             {
@@ -528,6 +542,13 @@ window.SKI_DATA = {
               "url": "data/webcams/san_isidro/requejines/20261230_2131.jpg",
               "sha256": "543300cf889d01f34ef025b462b07db7c38fd2a33555512505abc22c373a76ee",
               "is_sample": false
+            },
+            {
+              "timestamp": "2026-12-31T21:46:39+01:00",
+              "label": "31 dic · 21:46",
+              "url": "data/webcams/san_isidro/requejines/20261231_2146.jpg",
+              "sha256": "82c8d9f7e6393b887f926d2abfc738d48198743154184788352142b901883a19",
+              "is_sample": false
             }
           ]
         },
@@ -537,7 +558,7 @@ window.SKI_DATA = {
           "elevation": "1.950 m",
           "live_url": "https://www.nieveleonsanisidro.com/img/sanisidro/webcam/Riopinos.jpg?intmp=1798630245",
           "external_page": "https://www.nieveleonsanisidro.com/",
-          "latest_image": "data/webcams/san_isidro/riopinos/20261230_2131.jpg",
+          "latest_image": "data/webcams/san_isidro/riopinos/20261231_2146.jpg",
           "is_sample": false,
           "history": [
             {
@@ -560,6 +581,13 @@ window.SKI_DATA = {
               "url": "data/webcams/san_isidro/riopinos/20261230_2131.jpg",
               "sha256": "94cfb2ae8442b37d8e12684a75470011e5b4c2404c6b2a1118a91a2b48f12dc8",
               "is_sample": false
+            },
+            {
+              "timestamp": "2026-12-31T21:46:39+01:00",
+              "label": "31 dic · 21:46",
+              "url": "data/webcams/san_isidro/riopinos/20261231_2146.jpg",
+              "sha256": "81b68c7af445e2630e8cd3cb033f6cdd95427e51477a73c5f7ac3904dbcd0f10",
+              "is_sample": false
             }
           ]
         },
@@ -569,7 +597,7 @@ window.SKI_DATA = {
           "elevation": "1.500 m",
           "live_url": "https://www.nieveleonsanisidro.com/img/sanisidro/webcam/Salencias.jpg?intmp=1798630245",
           "external_page": "https://www.nieveleonsanisidro.com/",
-          "latest_image": "data/webcams/san_isidro/salencias/20261230_2131.jpg",
+          "latest_image": "data/webcams/san_isidro/salencias/20261231_2146.jpg",
           "is_sample": false,
           "history": [
             {
@@ -592,12 +620,19 @@ window.SKI_DATA = {
               "url": "data/webcams/san_isidro/salencias/20261230_2131.jpg",
               "sha256": "a1fbf967c121541b0f6386585dddaec697516d3f8ac829d085e68ef840ad8c80",
               "is_sample": false
+            },
+            {
+              "timestamp": "2026-12-31T21:46:39+01:00",
+              "label": "31 dic · 21:46",
+              "url": "data/webcams/san_isidro/salencias/20261231_2146.jpg",
+              "sha256": "c5d08be0a45944dfb11a73c7578fb86a5e13d87d44e5112712302b0beb06f128",
+              "is_sample": false
             }
           ]
         }
       ],
       "weather": {
-        "updated_at": "2026-12-31T14:42:44+01:00",
+        "updated_at": "2026-12-31T21:45:44+01:00",
         "sources": {
           "yr": [
             {
@@ -605,13 +640,13 @@ window.SKI_DATA = {
               "label": "Hoy",
               "icon": "fog",
               "condition": "Niebla",
-              "temp_max": -1.9,
-              "temp_min": -5.4,
-              "feels_max": -7.4,
-              "feels_min": -9.8,
-              "wind_max": 23.0,
-              "gust_max": 34.0,
-              "snow_cm": 0.5,
+              "temp_max": -4.8,
+              "temp_min": -5.2,
+              "feels_max": -9.1,
+              "feels_min": -10.1,
+              "wind_max": 12.0,
+              "gust_max": 18.0,
+              "snow_cm": 0.0,
               "rain_mm": 0.0,
               "precip_prob": null
             },
@@ -620,29 +655,29 @@ window.SKI_DATA = {
               "label": "Mañana",
               "icon": "cloudy",
               "condition": "Nuboso",
-              "temp_max": 2.8,
+              "temp_max": 3.0,
               "temp_min": -5.3,
-              "feels_max": -1.7,
+              "feels_max": -0.8,
               "feels_min": -10.3,
-              "wind_max": 23.0,
-              "gust_max": 34.0,
-              "snow_cm": 0.4,
+              "wind_max": 20.0,
+              "gust_max": 29.0,
+              "snow_cm": 0.6,
               "rain_mm": 0.4,
               "precip_prob": null
             },
             {
               "date": "2027-01-02",
               "label": "Pasado",
-              "icon": "snow_heavy",
-              "condition": "Nieve intensa",
+              "icon": "sleet",
+              "condition": "Aguanieve",
               "temp_max": 1.8,
-              "temp_min": -3.8,
-              "feels_max": -2.9,
-              "feels_min": -9.9,
-              "wind_max": 21.0,
-              "gust_max": 31.0,
-              "snow_cm": 34.9,
-              "rain_mm": 2.5,
+              "temp_min": -3.4,
+              "feels_max": -2.6,
+              "feels_min": -8.6,
+              "wind_max": 20.0,
+              "gust_max": 30.0,
+              "snow_cm": 38.2,
+              "rain_mm": 14.3,
               "precip_prob": null
             },
             {
@@ -650,13 +685,13 @@ window.SKI_DATA = {
               "label": "+3 días",
               "icon": "snow",
               "condition": "Nevadas",
-              "temp_max": -2.5,
+              "temp_max": -2.3,
               "temp_min": -5.0,
-              "feels_max": -5.2,
-              "feels_min": -9.7,
-              "wind_max": 18.0,
-              "gust_max": 27.0,
-              "snow_cm": 3.3,
+              "feels_max": -6.1,
+              "feels_min": -8.8,
+              "wind_max": 14.0,
+              "gust_max": 21.0,
+              "snow_cm": 3.5,
               "rain_mm": 0.0,
               "precip_prob": null
             }
@@ -665,62 +700,62 @@ window.SKI_DATA = {
             {
               "date": "2026-12-31",
               "label": "Hoy",
-              "icon": "snow",
-              "condition": "Chubascos de nieve",
-              "temp_max": -2.0,
-              "temp_min": -6.8,
-              "feels_max": -5.8,
-              "feels_min": -10.8,
-              "wind_max": 23.0,
-              "gust_max": 64.0,
-              "snow_cm": 2.1,
-              "rain_mm": 0.0,
-              "precip_prob": 90
+              "icon": "snow_heavy",
+              "condition": "Nieve intensa",
+              "temp_max": -1.8,
+              "temp_min": -4.7,
+              "feels_max": -6.0,
+              "feels_min": -10.9,
+              "wind_max": 38.0,
+              "gust_max": 70.0,
+              "snow_cm": 6.9,
+              "rain_mm": 1.0,
+              "precip_prob": null
             },
             {
               "date": "2027-01-01",
               "label": "Mañana",
-              "icon": "rain_light",
-              "condition": "Llovizna débil",
-              "temp_max": 1.6,
-              "temp_min": -6.6,
-              "feels_max": -2.7,
-              "feels_min": -10.7,
-              "wind_max": 14.0,
-              "gust_max": 53.0,
+              "icon": "cloudy",
+              "condition": "Nuboso",
+              "temp_max": 2.7,
+              "temp_min": -4.4,
+              "feels_max": -1.3,
+              "feels_min": -9.6,
+              "wind_max": 20.0,
+              "gust_max": 49.0,
               "snow_cm": 0.0,
-              "rain_mm": 1.1,
-              "precip_prob": 73
+              "rain_mm": 0.0,
+              "precip_prob": null
             },
             {
               "date": "2027-01-02",
               "label": "Pasado",
               "icon": "snow_heavy",
               "condition": "Nieve intensa",
-              "temp_max": 0.8,
-              "temp_min": -4.3,
-              "feels_max": -3.0,
-              "feels_min": -9.3,
-              "wind_max": 18.0,
-              "gust_max": 70.0,
-              "snow_cm": 10.5,
-              "rain_mm": 17.0,
-              "precip_prob": 100
+              "temp_max": 3.7,
+              "temp_min": -2.9,
+              "feels_max": -0.7,
+              "feels_min": -7.6,
+              "wind_max": 30.0,
+              "gust_max": 77.0,
+              "snow_cm": 8.6,
+              "rain_mm": 47.7,
+              "precip_prob": null
             },
             {
               "date": "2027-01-03",
               "label": "+3 días",
               "icon": "snow_heavy",
               "condition": "Nieve intensa",
-              "temp_max": -2.3,
-              "temp_min": -5.1,
-              "feels_max": -6.4,
-              "feels_min": -9.7,
+              "temp_max": -0.5,
+              "temp_min": -3.6,
+              "feels_max": -4.2,
+              "feels_min": -8.2,
               "wind_max": 17.0,
-              "gust_max": 49.0,
-              "snow_cm": 13.9,
-              "rain_mm": 0.8,
-              "precip_prob": 100
+              "gust_max": 50.0,
+              "snow_cm": 20.1,
+              "rain_mm": 3.7,
+              "precip_prob": null
             }
           ],
           "gfs": [
@@ -730,12 +765,12 @@ window.SKI_DATA = {
               "icon": "snow",
               "condition": "Chubascos de nieve",
               "temp_max": -1.9,
-              "temp_min": -8.3,
+              "temp_min": -7.3,
               "feels_max": -5.6,
-              "feels_min": -12.1,
+              "feels_min": -10.7,
               "wind_max": 18.0,
-              "gust_max": 35.0,
-              "snow_cm": 8.3,
+              "gust_max": 32.0,
+              "snow_cm": 8.1,
               "rain_mm": 0.0,
               "precip_prob": 100
             },
@@ -744,29 +779,29 @@ window.SKI_DATA = {
               "label": "Mañana",
               "icon": "fog",
               "condition": "Niebla",
-              "temp_max": 1.2,
-              "temp_min": -8.3,
-              "feels_max": -2.1,
-              "feels_min": -12.4,
-              "wind_max": 16.0,
-              "gust_max": 25.0,
+              "temp_max": -0.1,
+              "temp_min": -8.2,
+              "feels_max": -3.9,
+              "feels_min": -12.3,
+              "wind_max": 13.0,
+              "gust_max": 19.0,
               "snow_cm": 0.0,
               "rain_mm": 0.0,
-              "precip_prob": 11
+              "precip_prob": 28
             },
             {
               "date": "2027-01-02",
               "label": "Pasado",
               "icon": "snow",
               "condition": "Chubascos de nieve",
-              "temp_max": 0.9,
-              "temp_min": -4.1,
-              "feels_max": -2.4,
-              "feels_min": -9.1,
+              "temp_max": 2.1,
+              "temp_min": -3.9,
+              "feels_max": -2.0,
+              "feels_min": -8.7,
               "wind_max": 18.0,
-              "gust_max": 38.0,
-              "snow_cm": 2.9,
-              "rain_mm": 30.3,
+              "gust_max": 63.0,
+              "snow_cm": 4.2,
+              "rain_mm": 35.8,
               "precip_prob": 100
             },
             {
@@ -774,15 +809,15 @@ window.SKI_DATA = {
               "label": "+3 días",
               "icon": "snow_heavy",
               "condition": "Nieve intensa",
-              "temp_max": -2.7,
-              "temp_min": -5.5,
-              "feels_max": -6.5,
-              "feels_min": -9.3,
+              "temp_max": -2.0,
+              "temp_min": -5.3,
+              "feels_max": -6.3,
+              "feels_min": -9.7,
               "wind_max": 16.0,
-              "gust_max": 30.0,
-              "snow_cm": 12.2,
-              "rain_mm": 1.1,
-              "precip_prob": 84
+              "gust_max": 28.0,
+              "snow_cm": 18.1,
+              "rain_mm": 3.0,
+              "precip_prob": 97
             }
           ]
         }
@@ -816,7 +851,7 @@ window.SKI_DATA = {
       "report": {
         "status": "Abierta",
         "status_key": "open",
-        "updated_at": "2026-12-31T14:44:03+01:00",
+        "updated_at": "2026-12-31T21:46:44+01:00",
         "km_open": 10.0,
         "km_total": 15.0,
         "forecast_tomorrow_km": 10.0,
@@ -824,7 +859,7 @@ window.SKI_DATA = {
         "forecast_tomorrow_note": "Condiciones estables respecto a hoy (estimación automática; consultar parte matinal oficial).",
         "snow_min_cm": 5,
         "snow_max_cm": 20,
-        "snow_quality": "Primavera",
+        "snow_quality": "Polvo",
         "lifts_open": 5,
         "lifts_total": 5,
         "slopes": {
@@ -846,7 +881,7 @@ window.SKI_DATA = {
           }
         },
         "observations": "Parte de referencia inicial con los totales oficiales de la estación (15 pistas / 8,76 km). Al activar GitHub Actions se actualizará automáticamente con el parte y las cámaras en directo.",
-        "source_used": "Web oficial"
+        "source_used": "Web oficial + Infonieve"
       },
       "webcams": [
         {
@@ -855,7 +890,7 @@ window.SKI_DATA = {
           "elevation": "1.487 m",
           "live_url": "https://fuentesdeinvierno.com/tmp/camara1.jpg",
           "external_page": "https://fuentesdeinvierno.com/",
-          "latest_image": "data/webcams/fuentes_de_invierno/zona_baja/20261231_1444.jpg",
+          "latest_image": "data/webcams/fuentes_de_invierno/zona_baja/20261231_2146.jpg",
           "is_sample": false,
           "history": [
             {
@@ -906,6 +941,13 @@ window.SKI_DATA = {
               "url": "data/webcams/fuentes_de_invierno/zona_baja/20261231_1444.jpg",
               "sha256": "af3ba4f3dd0b1404f6f0e18fd75e165acaa522f69c54bb36b2376eaddf18bff1",
               "is_sample": false
+            },
+            {
+              "timestamp": "2026-12-31T21:46:45+01:00",
+              "label": "31 dic · 21:46",
+              "url": "data/webcams/fuentes_de_invierno/zona_baja/20261231_2146.jpg",
+              "sha256": "72e98cfa6f8566868d807c412b4eb162d7c5f4090d4e7b6590c7b496f73e549e",
+              "is_sample": false
             }
           ]
         },
@@ -915,7 +957,7 @@ window.SKI_DATA = {
           "elevation": "1.700 m",
           "live_url": "https://fuentesdeinvierno.com/tmp/camara2.jpg",
           "external_page": "https://www.infonieve.es/estacion-esqui/fuentes-de-invierno/webcams/",
-          "latest_image": "data/webcams/fuentes_de_invierno/zona_media/20261231_1444.jpg",
+          "latest_image": "data/webcams/fuentes_de_invierno/zona_media/20261231_2146.jpg",
           "is_sample": false,
           "history": [
             {
@@ -966,6 +1008,13 @@ window.SKI_DATA = {
               "url": "data/webcams/fuentes_de_invierno/zona_media/20261231_1444.jpg",
               "sha256": "ed44a27cd1fecc2b7e519efd02b9c3b377589ab9f8bc09989065c1fffbe6c68d",
               "is_sample": false
+            },
+            {
+              "timestamp": "2026-12-31T21:46:45+01:00",
+              "label": "31 dic · 21:46",
+              "url": "data/webcams/fuentes_de_invierno/zona_media/20261231_2146.jpg",
+              "sha256": "af71ca657b43461036c61fff5aae8714399b41e85c3419845d2ca6ad32205415",
+              "is_sample": false
             }
           ]
         },
@@ -989,7 +1038,7 @@ window.SKI_DATA = {
         }
       ],
       "weather": {
-        "updated_at": "2026-12-31T14:42:44+01:00",
+        "updated_at": "2026-12-31T21:45:44+01:00",
         "sources": {
           "yr": [
             {
@@ -997,13 +1046,13 @@ window.SKI_DATA = {
               "label": "Hoy",
               "icon": "fog",
               "condition": "Niebla",
-              "temp_max": -1.4,
-              "temp_min": -4.9,
-              "feels_max": -6.8,
-              "feels_min": -9.2,
-              "wind_max": 23.0,
-              "gust_max": 34.0,
-              "snow_cm": 0.5,
+              "temp_max": -4.3,
+              "temp_min": -4.7,
+              "feels_max": -8.5,
+              "feels_min": -9.5,
+              "wind_max": 12.0,
+              "gust_max": 18.0,
+              "snow_cm": 0.0,
               "rain_mm": 0.0,
               "precip_prob": null
             },
@@ -1012,14 +1061,14 @@ window.SKI_DATA = {
               "label": "Mañana",
               "icon": "cloudy",
               "condition": "Nuboso",
-              "temp_max": 3.3,
+              "temp_max": 3.5,
               "temp_min": -4.8,
-              "feels_max": -1.1,
-              "feels_min": -9.7,
-              "wind_max": 23.0,
-              "gust_max": 34.0,
+              "feels_max": -0.2,
+              "feels_min": -9.6,
+              "wind_max": 20.0,
+              "gust_max": 29.0,
               "snow_cm": 0.4,
-              "rain_mm": 0.4,
+              "rain_mm": 0.7,
               "precip_prob": null
             },
             {
@@ -1028,13 +1077,13 @@ window.SKI_DATA = {
               "icon": "sleet",
               "condition": "Aguanieve",
               "temp_max": 2.3,
-              "temp_min": -3.3,
-              "feels_max": -2.3,
-              "feels_min": -9.3,
-              "wind_max": 21.0,
-              "gust_max": 31.0,
-              "snow_cm": 29.5,
-              "rain_mm": 8.5,
+              "temp_min": -2.9,
+              "feels_max": -2.0,
+              "feels_min": -7.9,
+              "wind_max": 20.0,
+              "gust_max": 30.0,
+              "snow_cm": 27.3,
+              "rain_mm": 26.5,
               "precip_prob": null
             },
             {
@@ -1042,13 +1091,13 @@ window.SKI_DATA = {
               "label": "+3 días",
               "icon": "snow",
               "condition": "Nevadas",
-              "temp_max": -2.0,
+              "temp_max": -1.8,
               "temp_min": -4.5,
-              "feels_max": -4.7,
-              "feels_min": -9.1,
-              "wind_max": 18.0,
-              "gust_max": 27.0,
-              "snow_cm": 3.3,
+              "feels_max": -5.5,
+              "feels_min": -8.2,
+              "wind_max": 14.0,
+              "gust_max": 21.0,
+              "snow_cm": 3.5,
               "rain_mm": 0.0,
               "precip_prob": null
             }
@@ -1060,43 +1109,43 @@ window.SKI_DATA = {
               "icon": "snow",
               "condition": "Chubascos de nieve",
               "temp_max": -1.4,
-              "temp_min": -6.3,
+              "temp_min": -5.9,
               "feels_max": -5.2,
-              "feels_min": -10.2,
+              "feels_min": -9.8,
               "wind_max": 23.0,
-              "gust_max": 64.0,
-              "snow_cm": 2.1,
+              "gust_max": 63.0,
+              "snow_cm": 2.0,
               "rain_mm": 0.0,
-              "precip_prob": 78
+              "precip_prob": 80
             },
             {
               "date": "2027-01-01",
               "label": "Mañana",
               "icon": "rain_light",
               "condition": "Llovizna débil",
-              "temp_max": 2.1,
+              "temp_max": 2.3,
               "temp_min": -6.1,
-              "feels_max": -2.1,
-              "feels_min": -10.2,
-              "wind_max": 14.0,
+              "feels_max": -1.8,
+              "feels_min": -10.1,
+              "wind_max": 15.0,
               "gust_max": 53.0,
               "snow_cm": 0.0,
-              "rain_mm": 1.1,
-              "precip_prob": 53
+              "rain_mm": 1.4,
+              "precip_prob": 82
             },
             {
               "date": "2027-01-02",
               "label": "Pasado",
-              "icon": "rain",
-              "condition": "Chubascos moderados",
-              "temp_max": 1.4,
-              "temp_min": -3.7,
+              "icon": "storm",
+              "condition": "Tormenta",
+              "temp_max": 2.2,
+              "temp_min": -3.5,
               "feels_max": -2.4,
-              "feels_min": -8.7,
-              "wind_max": 18.0,
-              "gust_max": 70.0,
-              "snow_cm": 8.6,
-              "rain_mm": 19.4,
+              "feels_min": -7.5,
+              "wind_max": 19.0,
+              "gust_max": 71.0,
+              "snow_cm": 8.2,
+              "rain_mm": 29.7,
               "precip_prob": 100
             },
             {
@@ -1104,15 +1153,15 @@ window.SKI_DATA = {
               "label": "+3 días",
               "icon": "snow_heavy",
               "condition": "Nieve intensa",
-              "temp_max": -1.7,
+              "temp_max": -1.0,
               "temp_min": -4.5,
-              "feels_max": -5.8,
-              "feels_min": -9.1,
-              "wind_max": 17.0,
-              "gust_max": 49.0,
-              "snow_cm": 13.9,
-              "rain_mm": 0.8,
-              "precip_prob": 100
+              "feels_max": -4.2,
+              "feels_min": -8.6,
+              "wind_max": 13.0,
+              "gust_max": 40.0,
+              "snow_cm": 9.7,
+              "rain_mm": 1.0,
+              "precip_prob": 99
             }
           ],
           "gfs": [
@@ -1122,12 +1171,12 @@ window.SKI_DATA = {
               "icon": "snow",
               "condition": "Chubascos de nieve",
               "temp_max": -1.4,
-              "temp_min": -7.8,
+              "temp_min": -6.8,
               "feels_max": -5.0,
-              "feels_min": -11.5,
+              "feels_min": -10.1,
               "wind_max": 18.0,
               "gust_max": 34.0,
-              "snow_cm": 8.3,
+              "snow_cm": 8.1,
               "rain_mm": 0.0,
               "precip_prob": 100
             },
@@ -1136,29 +1185,29 @@ window.SKI_DATA = {
               "label": "Mañana",
               "icon": "fog",
               "condition": "Niebla",
-              "temp_max": 1.7,
-              "temp_min": -7.8,
-              "feels_max": -1.5,
-              "feels_min": -11.8,
-              "wind_max": 16.0,
-              "gust_max": 16.0,
+              "temp_max": 0.4,
+              "temp_min": -7.7,
+              "feels_max": -3.3,
+              "feels_min": -11.7,
+              "wind_max": 13.0,
+              "gust_max": 15.0,
               "snow_cm": 0.0,
               "rain_mm": 0.0,
-              "precip_prob": 26
+              "precip_prob": 38
             },
             {
               "date": "2027-01-02",
               "label": "Pasado",
               "icon": "snow",
               "condition": "Chubascos de nieve",
-              "temp_max": 1.5,
-              "temp_min": -3.6,
-              "feels_max": -1.8,
-              "feels_min": -8.5,
+              "temp_max": 2.6,
+              "temp_min": -3.4,
+              "feels_max": -1.4,
+              "feels_min": -8.2,
               "wind_max": 18.0,
-              "gust_max": 47.0,
-              "snow_cm": 2.8,
-              "rain_mm": 30.5,
+              "gust_max": 68.0,
+              "snow_cm": 4.1,
+              "rain_mm": 36.0,
               "precip_prob": 100
             },
             {
@@ -1166,15 +1215,15 @@ window.SKI_DATA = {
               "label": "+3 días",
               "icon": "snow_heavy",
               "condition": "Nieve intensa",
-              "temp_max": -2.2,
-              "temp_min": -5.0,
-              "feels_max": -5.9,
-              "feels_min": -8.7,
+              "temp_max": -1.5,
+              "temp_min": -4.8,
+              "feels_max": -5.7,
+              "feels_min": -9.2,
               "wind_max": 16.0,
-              "gust_max": 24.0,
-              "snow_cm": 12.2,
-              "rain_mm": 1.1,
-              "precip_prob": 78
+              "gust_max": 28.0,
+              "snow_cm": 18.1,
+              "rain_mm": 3.0,
+              "precip_prob": 97
             }
           ]
         }
